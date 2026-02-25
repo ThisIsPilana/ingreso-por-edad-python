@@ -1,0 +1,89 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.5.0">
+  <diagram name="Página-1" id="a2gZGhHYHjKss5nYdl02">
+    <mxGraphModel dx="872" dy="491" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-15" edge="1" parent="1" source="1hR7XL7QF6q_Z5-D0FaR-1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="1hR7XL7QF6q_Z5-D0FaR-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Inicio" vertex="1">
+          <mxGeometry height="80" width="80" x="374" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-16" edge="1" parent="1" source="1hR7XL7QF6q_Z5-D0FaR-2" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="1hR7XL7QF6q_Z5-D0FaR-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Mostrar mensaje: &quot;Por favor, ingrese la edad del cliente: &quot;" vertex="1">
+          <mxGeometry height="80" width="190" x="320" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-8" edge="1" parent="1" source="1hR7XL7QF6q_Z5-D0FaR-3" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="1hR7XL7QF6q_Z5-D0FaR-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-14" edge="1" parent="1" source="1hR7XL7QF6q_Z5-D0FaR-3" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;startSize=8;endSize=8;" target="1hR7XL7QF6q_Z5-D0FaR-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-3" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Si edad &amp;gt;=18" vertex="1">
+          <mxGeometry height="100" width="100" x="364" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-23" edge="1" parent="1" source="1hR7XL7QF6q_Z5-D0FaR-7" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="570" />
+            </Array>
+            <mxPoint x="410" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Asignarle a la variable permitido que sea verdadero" vertex="1">
+          <mxGeometry height="60" width="120" x="610" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-18" edge="1" parent="1" source="1hR7XL7QF6q_Z5-D0FaR-10" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="1hR7XL7QF6q_Z5-D0FaR-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Asignarle a la variable permitido que sea falso" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Si&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="500" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;No&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="414" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-21" edge="1" parent="1" source="1hR7XL7QF6q_Z5-D0FaR-17" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="1hR7XL7QF6q_Z5-D0FaR-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-22" edge="1" parent="1" source="1hR7XL7QF6q_Z5-D0FaR-17" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="1hR7XL7QF6q_Z5-D0FaR-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-17" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="¿Esta permitido el ingreso según la edad?" vertex="1">
+          <mxGeometry height="160" width="170" x="329" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-28" edge="1" parent="1" source="1hR7XL7QF6q_Z5-D0FaR-19" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="920" />
+            </Array>
+            <mxPoint x="440" y="1010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-19" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Mostrar mensaje: &quot;Puedes ingresar a la discoteca&quot;" vertex="1">
+          <mxGeometry height="90" width="180" x="590" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-27" edge="1" parent="1" source="1hR7XL7QF6q_Z5-D0FaR-20" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="1hR7XL7QF6q_Z5-D0FaR-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-20" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Mostrar mensaje: &quot;Lo sentimos mucho, no se puede ingresar a la discoteca siendo menor de edad&quot;" vertex="1">
+          <mxGeometry height="90" width="208" x="312" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Si&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="510" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;No&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="414" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="1hR7XL7QF6q_Z5-D0FaR-26" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Fin" vertex="1">
+          <mxGeometry height="80" width="80" x="374" y="1010" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
